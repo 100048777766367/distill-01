@@ -1,0 +1,14 @@
+{
+    "contract_id": "bodhi.distill-01.v1",
+    "genesis_root": "100048777766367/contract",
+    "derived_node": "100048777766367/distill-01",
+    "ancestor_node": "100048777766367/distill",
+    "clan": "DISTILL_LINEAGE",
+    "role": "MODEL_DISTILLATION_WORKER_F1",
+    "rules": {
+        "zero_pii": true,
+        "quantization_precision": "INT8_SYMMETRIC",
+        "min_knowledge_retention_ratio": 0.85,
+        "pure_quantized_weights_only": true
+    }
+}

@@ -1,0 +1,18 @@
+{
+    "generation_epoch": 1,
+    "last_timestamp": 1798418320,
+    "updated_utc": "2026-12-28 00:38 UTC",
+    "quantum_cid": "738fbe1ef07c57357789c3b7b1e18502af559840bf3ca96e923c2a12ec68961fd4609fecdbdb46a04bc32a2407bdd8f061e5f0bb91f27b87d1ff3ceadd819948",
+    "upstream": {
+        "distill": {
+            "cid": "166da089f73f3cc5cd3e8a91",
+            "source": "live_raw"
+        },
+        "vault": {
+            "cid": "4fc542cfa532c30e97daa66b",
+            "source": "live_raw"
+        }
+    },
+    "retention_ratio": 0.999994,
+    "status": "distill_01_active"
+}
