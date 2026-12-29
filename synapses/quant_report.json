@@ -1,10 +1,10 @@
 {
-    "epoch": 3,
-    "updated_utc": "2026-12-29 00:46 UTC",
+    "epoch": 4,
+    "updated_utc": "2026-12-29 12:58 UTC",
     "dimension": 32,
-    "scale": 0.00787041,
-    "cosine_retention_ratio": 0.999995,
-    "mean_abs_error": 0.0017,
+    "scale": 0.00763275,
+    "cosine_retention_ratio": 0.999991,
+    "mean_abs_error": 0.0022,
     "compression_ratio": 4.0,
-    "int8_checksum": "ef8e9b1f1b78574c10ecfbcd"
+    "int8_checksum": "861592cf32208b33e4229ef1"
 }

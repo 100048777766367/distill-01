@@ -1,11 +1,11 @@
 {
-    "generation_epoch": 3,
-    "last_timestamp": 1798505175,
-    "updated_utc": "2026-12-29 00:46 UTC",
-    "quantum_cid": "7ab32323f3402841435ddf5f9bf8d0625477f596bde3ffc3886f0dacd01847f80702ee7713794feba5f9cc322c837b2e57ebc9070e969b3c987749a136375404",
+    "generation_epoch": 4,
+    "last_timestamp": 1798549135,
+    "updated_utc": "2026-12-29 12:58 UTC",
+    "quantum_cid": "78981ff59b17d642a4b12171f8783007811c245a94214e5263e395a77e9d2fd29ac2acb788a75579137637850702e508da13a7f43a3d585c471f9abdaf6864a7",
     "upstream": {
         "distill": {
-            "cid": "017cea35d5ab6685dffb72ca",
+            "cid": "17225c476683ea0c346f18ca",
             "source": "live_raw"
         },
         "vault": {
@@ -13,6 +13,6 @@
             "source": "live_raw"
         }
     },
-    "retention_ratio": 0.999995,
+    "retention_ratio": 0.999991,
     "status": "distill_01_active"
 }
