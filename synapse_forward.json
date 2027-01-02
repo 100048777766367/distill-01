@@ -1,9 +1,9 @@
 {
     "contract": "bodhi.distill-01.v1",
     "identity": "100048777766367/distill-01",
-    "epoch": 13,
-    "timestamp": 1798842321,
-    "cid": "d9ad00f042e7c0be0bc08c6fd15c579fbbc1e054a9c143387d2b6a9473de5a9467e758d5797e926d79a11fff3648bc14c1ba18187c117258a500a9b6fee6a9b3",
+    "epoch": 14,
+    "timestamp": 1798873129,
+    "cid": "abc43c3becc8f138704d2b4dbc83f579af05e2d069c788474e56d2ca8b3af0dc0bdddf078859aab1a0bb1205b242dab3167a9884eb0c4cd4cbbe73f0aa55bead",
     "retention_ratio": 0.999994,
     "quantization": "INT8_SYMMETRIC"
 }
